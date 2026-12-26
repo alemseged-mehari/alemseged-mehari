@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Alemseged Mehari 👋
 
-<!--
-**alemseged-mehari/alemseged-mehari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Developer from Ethiopia, building **Selbee AI**.
 
-Here are some ideas to get you started:
+## 🐝 Selbee AI
+An all-in-one AI assistant for freelancers, creators,
+students and entrepreneurs: chat, create content,
+generate images and videos, and get tasks done.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+👉 [Try Selbee AI](https://selbee.base44.app)
+
+## 📫 Connect with me
+- [LinkedIn](https://linkedin.com/in/alemseged-mehari-23a841434)
+- [X](https://x.com/SelbeeAI)
+- Email: tryselbee@gmail.com
